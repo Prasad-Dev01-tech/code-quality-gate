@@ -4,7 +4,7 @@ A small, offline checker for common project health signals. It helps review code
 
 ## Browser demo
 
-Open the static demo in `site/index.html` or visit the hosted demo after deployment. Choose a project folder and run the browser check. It reads selected files on your device; it does not upload their contents.
+Open the static demo in `site/index.html` or visit <https://prasad-dev01-tech.github.io/code-quality-gate/>. Choose a project folder and run the browser check. It reads selected files on your device; it does not upload their contents.
 
 ![Code Quality Gate browser demo](screenshots/code-quality-gate-demo.png)
 
