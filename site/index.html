@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0f18">
+  <meta name="description" content="Run a private, browser-based code quality check for common JavaScript project setup and secret-handling signals.">
+  <title>Code Quality Gate — Private Project Checks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#top">Q<span>G</span><i> / TOOL</i></a><span class="local-badge"><i></i> PRIVATE BROWSER CHECK</span><a href="../../prasad-dev-portfolio/index.html" class="back-link">Prasad.Dev ↗</a></header>
+  <main id="top" class="wrap">
+    <section class="hero"><p class="eyebrow"><span>01</span> / A SMALL DEVELOPER TOOL</p><h1>Ship with<br><span>more confidence.</span></h1><p class="intro">Quickly check common project setup and code hygiene signals. Choose files from your computer and scan them right here in your browser.</p><div class="privacy-note"><span class="lock">●</span><span><b>Your code stays on your device.</b><small>The browser reads selected files locally. Nothing is uploaded.</small></span></div></section>
+    <section class="scan-layout" aria-label="Choose a project to scan"><div class="scan-card"><div class="card-heading"><div><p class="eyebrow">02 / SELECT PROJECT FILES</p><h2>Run a local check</h2></div><span class="step">01 — 03</span></div><label class="drop-zone" id="drop-zone" for="project-files"><span class="upload-icon">↑</span><strong>Drop project files here</strong><small>or choose a folder from your computer</small><span class="pick-button">Choose project folder</span><input id="project-files" type="file" webkitdirectory directory multiple accept=".js,.jsx,.mjs,.cjs,.ts,.tsx,.json,.env,.gitignore"></label><p class="file-hint" id="file-hint">JavaScript / TypeScript files plus package.json and .gitignore · up to 100 files / 1 MB</p><div class="form-actions"><button id="scan-button" class="primary-button" type="button" disabled>Scan selected files <span>↗</span></button><button id="sample-button" class="text-button" type="button">Try a sample report</button></div><p class="error" id="scan-error" role="status"></p></div>
+      <aside class="checks-card"><p class="eyebrow">WHAT IT LOOKS FOR</p><ul><li><span>✓</span><div><b>Project setup</b><small>Test and lint scripts in package.json</small></div></li><li><span>✓</span><div><b>Secret hygiene</b><small>.env ignore rule and credential-like patterns</small></div></li><li><span>✓</span><div><b>Maintenance signals</b><small>console.log and TODO / FIXME markers</small></div></li></ul><div class="scope-note"><b>Helpful signal, not a security audit.</b><p>Pattern checks can miss issues or flag harmless text. Review each result yourself.</p></div></aside></section>
+    <section class="report" id="report" hidden aria-live="polite"><div class="report-heading"><div><p class="eyebrow">03 / SCAN REPORT</p><h2 id="report-title">Project review</h2><p id="report-subtitle" class="report-subtitle"></p></div><button id="clear-button" class="text-button" type="button">Clear report</button></div><div class="summary" id="summary"></div><div class="finding-list" id="finding-list"></div></section>
+    <footer><span>CODE QUALITY GATE · BUILT BY PRASAD MOULI</span><span>NO AI API · NO SOURCE UPLOAD</span></footer>
+  </main>
+</body>
+</html>

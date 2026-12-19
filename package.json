@@ -1,0 +1,8 @@
+{
+  "name": "code-quality-gate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small offline checker for common project health signals.",
+  "scripts": { "start": "node scan.js", "test": "node --test" },
+  "engines": { "node": ">=20" }
+}
